@@ -19,7 +19,7 @@ window.PORTFOLIO_DATA = {
 
   social: {
     github: "https://github.com/Mehmetensarer",
-    linkedin: "https://www.linkedin.com/in/mehmet-ensar-er-9480b0381/",
+    linkedin: "https://www.linkedin.com/in/mehmetensarer/",
     instagram: "https://www.instagram.com/mehmetensarer/",
     email: "xmehmetensarer@gmail.com"
   },
